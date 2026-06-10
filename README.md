@@ -3,6 +3,10 @@
 Flipbook HTML5 interactivo generado a partir de `BROCHURE - RAFA TORRIJOS.pdf`.
 Sin suscripciones, sin marcas de agua, 100% tuyo. Pesa ~1.6 MB.
 
+**🔴 En vivo:** https://thedigitalraft.github.io/brochure-rafa-torrijos/
+**Repo:** https://github.com/thedigitalraft/brochure-rafa-torrijos
+(cada `git push` a `main` republica automáticamente)
+
 ## Qué incluye
 
 - **Intro animada**: typewriter "IA CON CRITERIO" + contadores de impacto animados.
